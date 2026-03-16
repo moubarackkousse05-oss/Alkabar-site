@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alkabar Tech | Maintenance Informatique | Réseau | Développement Web</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#070b16;
+color:white;
+line-height:1.6;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#020617;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+border-bottom:1px solid #0f172a;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#00c3ff;
+letter-spacing:1px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:28px;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00c3ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:0 20px;
+background:linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.85)),url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:64px;
+color:#00c3ff;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:35px;
+color:#cbd5f5;
+}
+
+.btn{
+background:#00c3ff;
+color:black;
+padding:16px 40px;
+border-radius:6px;
+font-weight:600;
+text-decoration:none;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#0ea5e9;
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-title h2{
+font-size:36px;
+color:#00c3ff;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:35px;
+}
+
+.card{
+background:#0f172a;
+padding:35px;
+border-radius:14px;
+transition:0.35s;
+border:1px solid #1e293b;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(0,0,0,.6);
+}
+
+.card h3{
+color:#00c3ff;
+margin-bottom:15px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:12px;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#0f172a;
+padding:20px;
+border-radius:8px;
+text-align:center;
+border:1px solid #1e293b;
+}
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.project{
+background:#0f172a;
+padding:25px;
+border-radius:10px;
+border:1px solid #1e293b;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact-box{
+background:#0f172a;
+padding:45px;
+border-radius:12px;
+max-width:650px;
+margin:auto;
+border:1px solid #1e293b;
+}
+
+.contact-box h3{
+color:#00c3ff;
+margin-top:10px;
+}
+
+form{
+margin-top:25px;
+}
+
+input,textarea{
+width:100%;
+padding:14px;
+margin-top:12px;
+border:none;
+border-radius:6px;
+background:#020617;
+color:white;
+}
+
+button{
+margin-top:15px;
+padding:14px 25px;
+border:none;
+background:#00c3ff;
+color:black;
+font-weight:600;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0ea5e9;
+}
+
+
+.facebook{
+position:fixed;
+right:20px;
+bottom:40px;
+}
+
+.whatsapp{
+position:fixed;
+left:20px;
+bottom:40px;
+}
+
+.facebook img,
+.whatsapp img{
+border-radius:50%;
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+transition:0.3s;
+}
+
+.facebook img:hover,
+.whatsapp img:hover{
+transform:scale(1.1);
+}
+
+footer{
+background:#020617;
+padding:30px;
+text-align:center;
+margin-top:60px;
+color:#94a3b8;
+}
+
+@media(max-width:900px){
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ALKABAR</div>
+
+<nav>
+<a href="#">Accueil</a>
+<a href="#services">Services</a>
+<a href="#about">Entreprise</a>
+<a href="#skills">Compétences</a>
+<a href="#portfolio">Projets</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>ALKABAR TECH</h1>
+<p>Maintenance Informatique • Réseaux • Développement Web</p>
+<a class="btn" href="Contact.html">Demander un service</a>
+</div>
+</section>
+
+<section id="services">
+
+<div class="section-title">
+<h2>Nos Services</h2>
+</div>
+
+<div class="services">
+
+<div class="card">
+<h3>Maintenance Informatique</h3>
+<p>Réparation d'ordinateurs, suppression de virus, optimisation Windows, récupération de données et installation de logiciels professionnels.</p>
+</div>
+
+<div class="card">
+<h3>Réseaux Informatiques</h3>
+<p>Installation de réseaux LAN et WiFi, configuration routeurs, serveurs Windows, partage sécurisé et optimisation réseau.</p>
+</div>
+
+<div class="card">
+<h3>Développement Web</h3>
+<p>Création de sites web professionnels modernes, sites d'entreprises, portfolios et solutions digitales.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="section-title">
+<h2>À propos de Alkabar</h2>
+</div>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+
+<p>
+Alkabar Tech est une activité spécialisée dans les solutions informatiques modernes. Nous aidons particuliers et entreprises à résoudre leurs problèmes informatiques, installer des réseaux performants et créer des sites web professionnels.
+
+Notre mission est de fournir des services fiables, rapides et sécurisés afin d'améliorer la performance numérique de nos clients.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<div class="section-title">
+<h2>Compétences Techniques</h2>
+</div>
+
+<div class="skills">
+
+<div class="skill">Windows Server</div>
+<div class="skill">TCP/IP Réseau</div>
+<div class="skill">HTML / CSS</div>
+<div class="skill">Maintenance PC</div>
+<div class="skill">Virtualisation</div>
+
+</div>
+
+</section>
+
+<section id="portfolio">
+
+<div class="section-title">
+<h2>Projets & Réalisations</h2>
+</div>
+
+<div class="portfolio">
+
+<div class="project">
+<h3>Installation Réseau Entreprise</h3>
+<p>Mise en place d'un réseau local sécurisé pour bureaux professionnels.</p>
+</div>
+
+<div class="project">
+<h3>Maintenance Parc Informatique</h3>
+<p>Maintenance complète de plusieurs ordinateurs et serveurs.</p>
+</div>
+
+<div class="project">
+<h3>Création Site Web</h3>
+<p>Développement d'un site web professionnel pour entreprise.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<div class="section-title">
+<h2>Contact</h2>
+</div>
+
+<div class="contact-box">
+
+<p>Email professionnel</p>
+<h3>moubarackkousse05@mail.com</h3>
+
+<form>
+<input type="text" placeholder="Votre nom">
+<input type="email" placeholder="Votre email">
+<textarea rows="4" placeholder="Votre message"></textarea>
+<button type="submit">Envoyer message</button>
+</form>
+
+</div>
+
+</section>
+<!-- Bouton Facebook -->
+<a class="facebook" href="https://facebook.com/BarackAlkabar" target="_blank">
+<img src="facebook.png" alt="Facebook Alkabar" width="45">
+</a>
+
+<!-- Bouton WhatsApp -->
+<a class="whatsapp" href="https://wa.me/2290144485541" target="_blank">
+<img src="whasapp.png" alt="WhatsApp Alkabar" width="45">
+</a>
+
+
+
+<footer>
+
+© 2026 Alkabar Tech — Tous droits réservés
+
+</footer>
+
+</body>
+</html>
